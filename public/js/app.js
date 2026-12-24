@@ -14,11 +14,35 @@ function statusKelas(status) {
   return status.replace(/\s+/g, '-').toLowerCase();
 }
 
+function siapkanCctv() {
+  document.querySelectorAll('video[data-src]').forEach(video => {
+    if (window.Hls?.isSupported()) {
+      const hls = new Hls();
+      hls.loadSource(video.dataset.src);
+      hls.attachMedia(video);
+    } else {
+      video.src = video.dataset.src;
+    }
+  });
+
+  document.querySelectorAll('.perbesar').forEach(button => {
+    button.addEventListener('click', () => {
+      const layar = button.parentElement;
+      if (document.fullscreenElement) {
+        document.exitFullscreen();
+      } else if (layar.requestFullscreen) {
+        layar.requestFullscreen();
+      } else {
+        layar.querySelector('video')?.webkitEnterFullscreen?.();
+      }
+    });
+  });
+}
+
 function tampilkan(posts) {
   posts.forEach(p => {
     const card = document.getElementById(`status-${p.id}`);
     const row = document.getElementById(`row-${p.id}`);
-    const grafik = document.getElementById(`grafik-${p.id}`);
     const tinggi = p.tinggi === null ? '–' : `${p.tinggi} cm`;
 
     if (card) {
@@ -28,38 +52,7 @@ function tampilkan(posts) {
       card.className = `status-card status-${statusKelas(p.status)}`;
     }
 
-    function siapkanCctv() {
-      document.querySelectorAll('video[data-src]').forEach(video => {
-        if (window.Hls?.isSupported()) {
-          const hls = new Hls();
-          hls.loadSource(video.dataset.src);
-          hls.attachMedia(video);
-        } else {
-          video.src = video.dataset.src;
-        }
-      });
-
-      document.querySelectorAll('.perbesar').forEach(button => {
-        button.addEventListener('click', () => {
-          const layar = button.parentElement;
-          if (document.fullscreenElement) {
-            document.exitFullscreen();
-          } else if (layar.requestFullscreen) {
-            layar.requestFullscreen();
-          } else {
-            layar.querySelector('video')?.webkitEnterFullscreen?.();
-          }
-        });
-      });
-    }
-
     if (row) row.querySelector('.tma').textContent = tinggi;
-
-    if (grafik) {
-      const persen = p.tinggi === null ? 0 : Math.min(p.tinggi / p.max * 100, 100);
-      grafik.querySelector('.grafik-nilai').textContent = tinggi;
-      grafik.querySelector('.grafik-bar').style.height = `${persen}%`;
-    }
   });
 }
 

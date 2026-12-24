@@ -47,24 +47,6 @@
     @endforeach
   </section>
 
-  <section class="panel grafik-panel">
-    <div class="section-heading">
-      <h2>Grafik Tinggi Muka Air</h2>
-      <p>Perbandingan TMA saat ini dengan batas maksimum pos.</p>
-    </div>
-    <div class="grafik" aria-label="Grafik tinggi muka air">
-      @foreach ($posts as $p)
-      <div class="grafik-item" id="grafik-{{ $p['id'] }}">
-        <span class="grafik-nilai">{{ $p['tinggi'] === null ? '–' : $p['tinggi'].' cm' }}</span>
-        <div class="grafik-track">
-          <span class="grafik-bar" style="height: {{ $p['tinggi'] === null ? 0 : min($p['tinggi'] / $p['max'] * 100, 100) }}%"></span>
-        </div>
-        <span class="grafik-label">{{ $p['nama'] }}</span>
-      </div>
-      @endforeach
-    </div>
-  </section>
-
   <section class="panel tabel-panel">
     <div class="section-heading">
       <h2>Data Lokasi Pemantauan</h2>
