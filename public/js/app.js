@@ -28,6 +28,31 @@ function tampilkan(posts) {
       card.className = `status-card status-${statusKelas(p.status)}`;
     }
 
+    function siapkanCctv() {
+      document.querySelectorAll('video[data-src]').forEach(video => {
+        if (window.Hls?.isSupported()) {
+          const hls = new Hls();
+          hls.loadSource(video.dataset.src);
+          hls.attachMedia(video);
+        } else {
+          video.src = video.dataset.src;
+        }
+      });
+
+      document.querySelectorAll('.perbesar').forEach(button => {
+        button.addEventListener('click', () => {
+          const layar = button.parentElement;
+          if (document.fullscreenElement) {
+            document.exitFullscreen();
+          } else if (layar.requestFullscreen) {
+            layar.requestFullscreen();
+          } else {
+            layar.querySelector('video')?.webkitEnterFullscreen?.();
+          }
+        });
+      });
+    }
+
     if (row) row.querySelector('.tma').textContent = tinggi;
 
     if (grafik) {
@@ -60,4 +85,5 @@ async function perbarui() {
 }
 
 requestAnimationFrame(() => tampilkan(window.AWAL));
+siapkanCctv();
 perbarui();

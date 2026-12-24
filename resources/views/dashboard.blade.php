@@ -30,9 +30,19 @@
   <section class="status-grid" aria-label="Status lokasi pemantauan">
     @foreach ($posts as $p)
     <article class="status-card" id="status-{{ $p['id'] }}" data-status="{{ $p['status'] }}">
-      <p>{{ $p['nama'] }}</p>
-      <strong class="status">{{ $p['status'] }}</strong>
-      <span class="status-value">{{ $p['tinggi'] === null ? '–' : $p['tinggi'].' cm' }}</span>
+      <div class="cctv-view">
+        @if ($p['stream'])
+          <video data-src="{{ $p['stream'] }}" muted autoplay playsinline></video>
+        @else
+          <span>Kamera belum terhubung</span>
+        @endif
+        <button type="button" class="perbesar" aria-label="Perbesar CCTV {{ $p['nama'] }}">Perbesar</button>
+      </div>
+      <div class="status-detail">
+        <p>{{ $p['nama'] }}</p>
+        <strong class="status">{{ $p['status'] }}</strong>
+        <span class="status-value">{{ $p['tinggi'] === null ? '–' : $p['tinggi'].' cm' }}</span>
+      </div>
     </article>
     @endforeach
   </section>
@@ -80,6 +90,7 @@
 </main>
 
 <script>window.AWAL = @json($posts);</script>
+<script src="https://cdn.jsdelivr.net/npm/hls.js@1.5.17/dist/hls.min.js"></script>
 <script src="{{ asset('js/app.js') }}"></script>
 </body>
 </html>
