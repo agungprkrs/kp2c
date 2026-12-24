@@ -1,5 +1,6 @@
 :root{--navy:#2b3990;--orange:#f7941e;--green:#0e9444;--leaf:#8cc63f;--red:#d62828;--bg:#eef4f8;--text:#16213e}
 *{box-sizing:border-box;margin:0;padding:0}
+html,body{max-width:100%;overflow-x:hidden}
 body{font-family:Barlow,sans-serif;background:var(--bg);color:var(--text);padding:0 16px 40px}
 .topbar,main,.simulasi{max-width:1100px;margin:0 auto}
 .topbar{display:grid;grid-template-columns:auto auto minmax(0,1fr) auto;gap:16px;align-items:center;padding:20px 0}
@@ -8,7 +9,7 @@ body{font-family:Barlow,sans-serif;background:var(--bg);color:var(--text);paddin
 .back:hover{transform:translateY(-2px);background:#f8faff}
 .back:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
 h1,h2{font-family:'Barlow Condensed',sans-serif;color:var(--navy)}
-h1{font-size:clamp(1.7rem,5vw,2.8rem);line-height:1.05;text-transform:uppercase}
+h1{font-size:clamp(1.7rem,5vw,2.8rem);line-height:1.05;text-transform:uppercase;overflow-wrap:anywhere}
 #tanggal{margin-top:4px;color:#52606d}
 .live{padding:8px 14px;border-radius:99px;background:#e4f8eb;color:#087a35;font-weight:600;white-space:nowrap}
 .live.error{background:#ffe7e7;color:#b42318}
@@ -50,7 +51,7 @@ tr:last-child td{border-bottom:0}
   body{padding:0 12px 24px}
   .topbar{grid-template-columns:auto auto minmax(0,1fr);gap:10px;padding:14px 0}
   .topbar img{width:64px;border-radius:10px}
-  .topbar>div{min-width:0}
+  .topbar>div{min-width:0;overflow-wrap:anywhere}
   .back{padding:10px 12px}
   h1{font-size:clamp(1.45rem,7vw,2rem)}
   #tanggal{font-size:.85rem}
@@ -68,10 +69,21 @@ tr:last-child td{border-bottom:0}
   .grafik-track{width:38px}
   .grafik-label{font-size:.68rem}
 }
-@media (max-width:360px){
+@media (max-width:420px){
+  .topbar{grid-template-columns:auto auto minmax(0,1fr)}
   .topbar img{width:56px}
   .back{width:44px;padding:0}
   .back-label{display:none}
+  h1{font-size:clamp(1.2rem,6vw,1.45rem)}
+  #tanggal{font-size:.78rem}
+  .live{margin-top:0}
+  .status-detail{min-width:0}
+  .status-detail p,.status-detail .status{overflow-wrap:anywhere}
+  .cctv-view button{max-width:calc(100% - 20px)}
+  .panel{min-width:0}
+  .table-wrap{-webkit-overflow-scrolling:touch}
+}
+@media (max-width:360px){
   h1{font-size:1.35rem}
   .status-value{position:static;display:block;margin-top:8px}
   .grafik{grid-template-columns:repeat(2,minmax(0,1fr));height:auto;gap:22px 8px;border-bottom:0}
