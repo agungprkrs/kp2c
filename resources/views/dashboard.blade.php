@@ -10,6 +10,10 @@
 </head>
 <body>
 <header>
+  <a class="back" href="{{ url('/') }}" aria-label="Kembali ke beranda">
+    <span aria-hidden="true">←</span>
+    <span class="back-label">Kembali</span>
+  </a>
   <img src="{{ asset('images/logo-kp2c.jpg') }}?v=2" alt="Logo KP2C">
   <div>
     <h1>Pantau Sungai Cileungsi – Cikeas</h1>
