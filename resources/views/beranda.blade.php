@@ -6,7 +6,7 @@
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{{ asset('css/beranda.css') }}">
 </head><body>
-<nav><a href="{{ url('/') }}"><img src="{{ asset('images/logo-kp2c.jpg') }}?v=2" alt="Logo KP2C"></a><a href="#cerita">Cerita</a><a href="#kabar">Alur kabar</a><a class="pil" href="{{ url('/pantau') }}">Pantau sungai</a></nav>
+<nav><a href="{{ url('/') }}"><img src="{{ asset('images/logo-kp2c.jpg') }}?v=2" alt="Logo KP2C"></a><a href="#tentang">Tentang</a><a href="#cerita">Cerita</a><a href="#kabar">Alur kabar</a><a class="pil" href="{{ url('/pantau') }}">Pantau sungai</a></nav>
 
 <header>
   <h1>Halo, tetangga sungai.</h1>
@@ -17,6 +17,41 @@
     <path class="kali" d="M0 160Q125 120 250 160T500 160T750 160T1000 160"/>
   </svg>
 </header>
+
+<section id="tentang" class="profil">
+  <div class="profil-heading">
+    <span>Profil &amp; Sejarah KP2C</span>
+    <h2>Komunitas Peduli Sungai Cileungsi – Cikeas</h2>
+  </div>
+  <div class="profil-grid">
+    <article>
+      <span class="profil-icon" aria-hidden="true">2006</span>
+      <h3>Berawal dari Kepedulian</h3>
+      <p>Banjir besar 2006 mendorong warga untuk menjaga sungai dan saling mengingatkan ketika air mulai naik.</p>
+    </article>
+    <article>
+      <span class="profil-icon" aria-hidden="true">2016</span>
+      <h3>Berdirinya KP2C</h3>
+      <p>Puarman membentuk Komunitas Peduli Sungai Cileungsi Cikeas untuk memperkuat aksi warga dan koordinasi.</p>
+    </article>
+    <article>
+      <span class="profil-icon" aria-hidden="true">EWS</span>
+      <h3>Sistem Peringatan Dini</h3>
+      <p>Kamera dan sensor digunakan untuk memantau tinggi muka air di hulu dan menyebarkan kabar lebih cepat.</p>
+    </article>
+    <article>
+      <span class="profil-icon" aria-hidden="true">🌱</span>
+      <h3>Mitigasi &amp; Edukasi Sungai</h3>
+      <p>KP2C mengajak warga menjaga kebersihan sungai, memahami risiko banjir, dan bersiap mengikuti arahan BPBD.</p>
+    </article>
+  </div>
+  <div class="tentang-cta">
+    <span>Info Lengkap</span>
+    <h2>Kenali Gerakan Kami Lebih Dekat</h2>
+    <p>Temui perjalanan, kegiatan, dan peran warga dalam menjaga Sungai Cileungsi dan Cikeas.</p>
+    <a class="pil besar" href="#cerita">Tentang Kami</a>
+  </div>
+</section>
 
 <section id="cerita" class="dua">
   <h2>Berawal dari warga yang kebanjiran</h2>
