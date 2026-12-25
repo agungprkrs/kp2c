@@ -6,7 +6,7 @@
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{{ asset('css/beranda.css') }}">
 </head><body>
-<nav><a href="{{ url('/') }}"><img src="{{ asset('images/logo-kp2c.jpg') }}?v=2" alt="Logo KP2C"></a><a href="#tentang">Tentang</a><a href="#cerita">Cerita</a><a href="#kabar">Alur kabar</a><a class="pil" href="{{ url('/pantau') }}">Pantau sungai</a></nav>
+<nav><a href="{{ url('/') }}"><img src="{{ asset('images/logo-kp2c.jpg') }}?v=2" alt="Logo KP2C"></a><a href="#tentang">Tentang</a><a href="#cerita">Cerita</a><a href="#alur-sungai">Alur Sungai</a><a class="pil" href="{{ url('/pantau') }}">Pantau sungai</a></nav>
 
 <header>
   <div class="hero-background" aria-hidden="true">
@@ -55,6 +55,18 @@
     <p>Temui perjalanan, kegiatan, dan peran warga dalam menjaga Sungai Cileungsi dan Cikeas.</p>
     <a class="pil besar" href="#cerita">Tentang Kami</a>
   </div>
+</section>
+
+<section id="alur-sungai" class="alur-sungai">
+  <div class="alur-heading">
+    <span>Jalur Sungai</span>
+    <h2>Alur Sungai Cileungsi, Cikeas &amp; Kali Bekasi</h2>
+    <p>Kenali perjalanan air dari hulu hingga hilir dan titik-titik pemantauan warga KP2C.</p>
+  </div>
+  <figure>
+    <img src="{{ asset('images/alur-sungai.jpeg') }}" alt="Peta alur Sungai Cileungsi, Cikeas, dan Kali Bekasi">
+    <figcaption>Ilustrasi alur sungai dan titik pemantauan KP2C.</figcaption>
+  </figure>
 </section>
 
 <section id="cerita" class="dua">
