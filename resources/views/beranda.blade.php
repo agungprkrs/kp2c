@@ -9,16 +9,16 @@
 <nav><a href="{{ url('/') }}"><img src="{{ asset('images/logo-kp2c.jpg') }}?v=2" alt="Logo KP2C"></a><a href="#tentang">Tentang</a><a href="#cerita">Cerita</a><a href="#kabar">Alur kabar</a><a class="pil" href="{{ url('/pantau') }}">Pantau sungai</a></nav>
 
 <header>
+  <div class="hero-background" aria-hidden="true">
+    <video autoplay muted loop playsinline preload="metadata">
+      <source src="{{ asset('videos/home-background.mp4') }}" type="video/mp4">
+    </video>
+  </div>
   <div class="hero-copy">
     <span class="hero-kicker">Sistem peringatan dini warga</span>
     <h1>Pantau sungai,<br><em>lindungi rumah.</em></h1>
     <p>Kabar dari hulu, supaya warga di hilir sempat bersiap.</p>
     <a class="pil besar" href="{{ url('/pantau') }}">Lihat kondisi sungai <span aria-hidden="true">→</span></a>
-  </div>
-  <div class="hero-visual" aria-hidden="true">
-    <video autoplay muted loop playsinline preload="metadata">
-      <source src="{{ asset('videos/home-background.mp4') }}" type="video/mp4">
-    </video>
   </div>
 </header>
 
