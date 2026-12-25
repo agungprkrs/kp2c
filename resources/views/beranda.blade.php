@@ -3,7 +3,7 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>KP2C, tetangga yang menjaga sungai</title>
 <link rel="icon" type="image/x-icon" href="{{ asset('favicon.ico') }}?v=2">
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{{ asset('css/beranda.css') }}">
 </head><body>
 <nav><a href="{{ url('/') }}"><img src="{{ asset('images/logo-kp2c.jpg') }}?v=2" alt="Logo KP2C"></a><a href="#tentang">Tentang</a><a href="#cerita">Cerita</a><a href="#alur-sungai">Alur Sungai</a><a class="pil" href="{{ url('/pantau') }}">Pantau sungai</a></nav>
@@ -16,7 +16,7 @@
   </div>
   <div class="hero-copy">
     <span class="hero-kicker">Sistem peringatan dini warga</span>
-    <h1>Pantau sungai,<br><em>lindungi rumah.</em></h1>
+    <h1><span>Pantau sungai,</span><em>Lindungi rumah.</em></h1>
     <p>Kabar dari hulu, supaya warga di hilir sempat bersiap.</p>
     <a class="pil besar" href="{{ url('/pantau') }}">Lihat kondisi sungai <span aria-hidden="true">→</span></a>
   </div>
@@ -31,22 +31,22 @@
     <article>
       <span class="profil-icon" aria-hidden="true">2006</span>
       <h3>Berawal dari Kepedulian</h3>
-      <p>Banjir besar 2006 mendorong warga untuk menjaga sungai dan saling mengingatkan ketika air mulai naik.</p>
+      <p>Banjir besar 2006 melanda wilayah Sungai Cileungsi–Cikeas, menjadi titik awal warga membangun sistem peringatan Tinggi Muka Air (TMA) di hulu dan menyebarkan kabar ke warga via SMS.</p>
     </article>
     <article>
       <span class="profil-icon" aria-hidden="true">2016</span>
       <h3>Berdirinya KP2C</h3>
-      <p>Puarman membentuk Komunitas Peduli Sungai Cileungsi Cikeas untuk memperkuat aksi warga dan koordinasi.</p>
+      <p>Pada 5 Maret 2016, Puarman bersama relawan resmi mendirikan Komunitas Peduli Sungai Cileungsi–Cikeas (KP2C) di Bogor Kulon. Berdiri sebagai wadah warga untuk aksi bersih sungai, mitigasi, dan edukasi.</p>
     </article>
     <article>
       <span class="profil-icon" aria-hidden="true">EWS</span>
       <h3>Sistem Peringatan Dini</h3>
-      <p>Kamera dan sensor digunakan untuk memantau tinggi muka air di hulu dan menyebarkan kabar lebih cepat.</p>
+      <p>Memasang 12 titik CCTV dan sensor otomatis di hulu Cileungsi–Cikeas. Cek dan peringatan 24 jam, dengan data masuk ke kanal WhatsApp.</p>
     </article>
     <article>
       <span class="profil-icon" aria-hidden="true">🌱</span>
       <h3>Mitigasi &amp; Edukasi Sungai</h3>
-      <p>KP2C mengajak warga menjaga kebersihan sungai, memahami risiko banjir, dan bersiap mengikuti arahan BPBD.</p>
+      <p>KP2C mengajak warga untuk mendukung kampung tanggap bencana, rutin melakukan pembersihan sungai, serta memperluas komunikasi warga bersama pemerintah daerah, BPBD, dan dinas setempat.</p>
     </article>
   </div>
   <div class="tentang-cta">
