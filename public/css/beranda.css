@@ -9,14 +9,16 @@ nav a{color:inherit;text-decoration:none;font-weight:500}nav a:first-child{margi
 a.pil{background:rgba(43,57,144,.88);color:#fff;border-radius:99px;padding:10px 20px;text-decoration:none;display:inline-block;transition:transform .2s,box-shadow .2s;box-shadow:0 8px 22px #2b399026;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
 .pil:hover{transform:translateY(-2px)}a:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
 a.pil.besar{padding:16px 30px;background:rgba(247,148,30,.9);color:var(--tinta);font-weight:700;border:1px solid rgba(255,255,255,.72)}
-header{text-align:center;padding-top:56px;overflow:hidden}
+header{display:grid;grid-template-columns:minmax(0,.86fr) minmax(420px,1.14fr);align-items:center;gap:36px;max-width:1280px;margin:0 auto;padding:56px 5% 28px;overflow:visible}
+.hero-copy{text-align:left}
+.hero-kicker{display:inline-flex;margin-bottom:16px;padding:7px 13px;border:1px solid rgba(255,255,255,.86);border-radius:99px;background:rgba(255,255,255,.56);color:var(--navy);font-size:.78rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
 h1,h2,h3{color:var(--navy);line-height:1.1;letter-spacing:-.02em;overflow-wrap:anywhere}
-h1{font-size:clamp(2.8rem,9vw,6.5rem);padding:0 5%}
-header p{font-size:1.25rem;margin:20px 5% 28px}
-svg{display:block;width:100%;height:200px;margin-top:32px}
-.bukit{fill:var(--leaf)}
-.kali{fill:none;stroke:#fff;stroke-width:22;stroke-dasharray:90 24;animation:alir 3s linear infinite}
-@keyframes alir{to{stroke-dashoffset:-114}}
+h1{font-size:clamp(3.2rem,6.2vw,6.2rem);padding:0}
+h1 em{color:var(--orange);font-style:normal}
+.hero-copy p{font-size:1.25rem;margin:20px 0 28px;max-width:32ch}
+.hero-visual{position:relative;overflow:hidden;border:1px solid rgba(255,255,255,.82);border-radius:32px;box-shadow:0 24px 70px #2b399026;background:rgba(255,255,255,.42);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.hero-visual::after{content:"";position:absolute;inset:auto 12% -26px 12%;height:52px;border-radius:50%;background:#2b39901a;filter:blur(18px)}
+.hero-visual svg{display:block;width:100%;height:auto}
 section{padding:80px 8%}
 h2{font-size:clamp(1.9rem,4.5vw,3rem);margin-bottom:28px}
 .dua{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:24px}
@@ -37,18 +39,23 @@ h2{font-size:clamp(1.9rem,4.5vw,3rem);margin-bottom:28px}
 ol{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:32px;padding-left:24px}
 li::marker{color:var(--orange);font-weight:700;font-size:1.4rem}li{padding-left:8px}
 .ajakan{text-align:center;background:rgba(255,255,255,.42);border-top:1px solid var(--glass-border);border-bottom:1px solid var(--glass-border);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}.ajakan p{max-width:55ch;margin:auto}
-footer{background:rgba(247,148,30,.86);padding:32px 8%;font-weight:500;text-align:center;border-top:1px solid rgba(255,255,255,.72);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+footer{display:flex;justify-content:space-between;align-items:center;gap:24px;background:rgba(247,148,30,.86);padding:32px 8%;font-weight:500;border-top:1px solid rgba(255,255,255,.72);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+footer>div{display:flex;align-items:center;gap:14px}
+footer img{width:58px;border-radius:50%;background:#fff}
+footer a{color:inherit;font-weight:700}
 @media (max-width:640px){
   body{font-size:16px}
   nav{gap:12px;padding:12px 20px}
   nav img{width:52px}
   nav a{font-size:.9rem}
   nav a.pil{padding:8px 14px}
-  header{padding-top:36px}
+  header{display:block;padding:36px 20px 20px}
+  .hero-copy{text-align:center}
+  .hero-kicker{font-size:.72rem}
   h1{font-size:clamp(2.35rem,12vw,3.5rem)}
-  header p{font-size:1rem;margin:16px 20px 24px}
+  .hero-copy p{font-size:1rem;margin:16px auto 24px}
   a.pil.besar{padding:14px 24px}
-  svg{height:140px;margin-top:24px}
+  .hero-visual{margin-top:28px;border-radius:22px}
   section{padding:56px 20px}
   h2{font-size:clamp(1.75rem,8vw,2.35rem);margin-bottom:22px}
   .dua{gap:18px}
@@ -58,6 +65,8 @@ footer{background:rgba(247,148,30,.86);padding:32px 8%;font-weight:500;text-alig
   .tentang-cta{margin-top:24px;padding:24px 20px}
   ol{grid-template-columns:1fr;gap:28px}
   footer{padding:24px 20px}
+  footer{flex-direction:column;text-align:center}
+  footer>div{flex-direction:column}
 }
 @media (max-width:390px){
   nav{display:grid;grid-template-columns:auto 1fr 1fr;gap:8px 10px;padding:12px}
@@ -65,7 +74,7 @@ footer{background:rgba(247,148,30,.86);padding:32px 8%;font-weight:500;text-alig
   nav a:nth-child(2){grid-column:2;grid-row:1}
   nav a:nth-child(3){grid-column:3;grid-row:1}
   nav a:nth-child(4){grid-column:2;grid-row:2}
-  nav a.pil{grid-column:3;grid-row:2;justify-self:end;font-size:.72rem;padding:8px 9px;white-space:nowrap}
-  h1{font-size:clamp(1.75rem,9vw,2.3rem);padding:0 12px}
+  nav a.pil{grid-column:3;grid-row:2;justify-self:stretch;width:100%;font-size:.68rem;padding:8px 6px;text-align:center;white-space:nowrap}
+  h1{font-size:clamp(1.85rem,8.7vw,2.15rem);padding:0 8px}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
