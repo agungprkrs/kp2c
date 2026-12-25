@@ -16,76 +16,9 @@
     <a class="pil besar" href="{{ url('/pantau') }}">Lihat kondisi sungai <span aria-hidden="true">→</span></a>
   </div>
   <div class="hero-visual" aria-hidden="true">
-    <svg viewBox="0 0 1200 430" preserveAspectRatio="xMidYMid meet">
-      <defs>
-        <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0" stop-color="#dff7ff"/>
-          <stop offset=".55" stop-color="#bdeaff"/>
-          <stop offset="1" stop-color="#fff2c7"/>
-        </linearGradient>
-        <linearGradient id="river" x1="0" y1="0" x2="1" y2=".4">
-          <stop offset="0" stop-color="#68c7df"/>
-          <stop offset="1" stop-color="#2b91bf"/>
-        </linearGradient>
-      </defs>
-      <rect width="1200" height="430" rx="28" fill="url(#sky)"/>
-      <circle cx="1030" cy="82" r="42" fill="#fff3a6" opacity=".9"/>
-      <path d="M0 244C180 184 310 247 470 207S775 168 920 220s215 6 280-25v235H0Z" fill="#8cc63f" opacity=".72"/>
-      <path d="M0 280C220 248 385 290 560 250s315-44 640 40v140H0Z" fill="#5fae4f" opacity=".76"/>
-      <path d="M0 314C190 280 330 330 510 305s330-32 690 34v91H0Z" fill="url(#river)"/>
-      <g fill="#fff" opacity=".72">
-        <path d="M82 82c22-18 47-14 58 3 21-14 51-4 53 23H50c4-23 19-30 32-26Z"/>
-        <path d="M850 118c18-15 39-12 48 3 17-12 42-3 44 19H820c3-19 16-25 30-22Z"/>
-      </g>
-      <g class="scene-houses">
-        <g transform="translate(118 195)">
-          <rect x="0" y="42" width="132" height="94" rx="5" fill="#f9cf91"/>
-          <path d="M-12 49 66 0l78 49Z" fill="#d75f45"/>
-          <rect x="24" y="70" width="28" height="34" rx="3" fill="#dff7ff"/>
-          <rect x="78" y="70" width="28" height="34" rx="3" fill="#dff7ff"/>
-          <rect x="50" y="105" width="34" height="31" fill="#8b4e3d"/>
-        </g>
-        <g transform="translate(300 225)">
-          <rect x="0" y="35" width="108" height="80" rx="5" fill="#ffe0aa"/>
-          <path d="M-9 40 54 0l63 40Z" fill="#c94f3e"/>
-          <rect x="21" y="59" width="24" height="29" rx="3" fill="#dff7ff"/>
-          <rect x="66" y="59" width="24" height="29" rx="3" fill="#dff7ff"/>
-        </g>
-        <g transform="translate(470 245)">
-          <rect x="0" y="30" width="96" height="70" rx="5" fill="#ffd79a"/>
-          <path d="M-8 35 48 0l56 35Z" fill="#dc6548"/>
-          <rect x="19" y="52" width="22" height="27" rx="3" fill="#dff7ff"/>
-          <rect x="57" y="52" width="22" height="27" rx="3" fill="#dff7ff"/>
-        </g>
-      </g>
-      <g class="scene-trees">
-        <g transform="translate(42 263)">
-          <rect x="31" y="57" width="12" height="62" fill="#8b5a34"/>
-          <circle cx="37" cy="45" r="38" fill="#74b94f"/>
-          <circle cx="14" cy="58" r="25" fill="#90c95f"/>
-        </g>
-        <g transform="translate(650 255)">
-          <rect x="31" y="57" width="12" height="62" fill="#8b5a34"/>
-          <circle cx="37" cy="45" r="38" fill="#74b94f"/>
-          <circle cx="62" cy="59" r="25" fill="#90c95f"/>
-        </g>
-        <g transform="translate(1080 250)">
-          <rect x="31" y="57" width="12" height="62" fill="#8b5a34"/>
-          <circle cx="37" cy="45" r="38" fill="#74b94f"/>
-          <circle cx="14" cy="59" r="25" fill="#90c95f"/>
-        </g>
-      </g>
-      <g class="scene-river-details" fill="none" stroke="#fff" stroke-linecap="round">
-        <path d="M84 344c85-18 134 17 218-3" stroke-width="5" opacity=".66"/>
-        <path d="M750 352c95-18 168 12 272-7" stroke-width="5" opacity=".66"/>
-        <path d="M408 374c72-12 126 8 198-5" stroke-width="3" opacity=".52"/>
-      </g>
-      <g transform="translate(880 318)">
-        <path d="M0 26 102 0l48 28-74 24Z" fill="#d75f45"/>
-        <path d="M27 25 92 10l38 18-55 16Z" fill="#f7941e"/>
-        <path d="M72 7 92-22" stroke="#7b4a32" stroke-width="5"/>
-      </g>
-    </svg>
+    <video autoplay muted loop playsinline preload="metadata">
+      <source src="{{ asset('videos/home-background.mp4') }}" type="video/mp4">
+    </video>
   </div>
 </header>
 

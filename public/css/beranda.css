@@ -18,7 +18,7 @@ h1 em{color:var(--orange);font-style:normal}
 .hero-copy p{font-size:1.25rem;margin:20px 0 28px;max-width:32ch}
 .hero-visual{position:relative;overflow:hidden;border:1px solid rgba(255,255,255,.82);border-radius:32px;box-shadow:0 24px 70px #2b399026;background:rgba(255,255,255,.42);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
 .hero-visual::after{content:"";position:absolute;inset:auto 12% -26px 12%;height:52px;border-radius:50%;background:#2b39901a;filter:blur(18px)}
-.hero-visual svg{display:block;width:100%;height:auto}
+.hero-visual video{display:block;width:100%;height:auto;aspect-ratio:1200/430;object-fit:cover}
 section{padding:80px 8%}
 h2{font-size:clamp(1.9rem,4.5vw,3rem);margin-bottom:28px}
 .dua{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:24px}
