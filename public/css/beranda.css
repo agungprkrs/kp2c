@@ -13,7 +13,7 @@ header{position:relative;isolation:isolate;display:grid;place-items:center;min-h
 header::after{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(circle at 50% 50%,rgba(247,250,255,.88) 0,rgba(247,250,255,.58) 25%,rgba(247,250,255,.12) 55%,rgba(247,250,255,.04) 76%)}
 .hero-background{position:absolute;inset:0;z-index:-2;overflow:hidden}
 .hero-background video{width:100%;height:100%;object-fit:cover;object-position:center}
-.hero-copy{width:min(100%,760px);text-align:center;position:relative;z-index:1}
+.hero-copy{width:min(100%,760px);text-align:center;position:relative;z-index:1;transform:translate(-3%, -8%)}
 .hero-kicker{display:inline-flex;margin-bottom:16px;padding:7px 13px;border:1px solid rgba(255,255,255,.86);border-radius:99px;background:rgba(255,255,255,.56);color:var(--navy);font-size:.78rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
 h1,h2,h3{color:var(--navy);line-height:1.1;letter-spacing:-.02em;overflow-wrap:anywhere}
 h1{font-size:clamp(3.2rem,6.2vw,6.2rem);padding:0;text-transform:uppercase;font-weight:800}
@@ -63,6 +63,7 @@ footer a{color:inherit;font-weight:700}
   nav img{width:52px}
   nav a{font-size:.9rem}
   header{display:grid;min-height:560px;padding:54px 20px 44px}
+  .hero-copy{transform:translateY(-4%)}
   .hero-copy{text-align:center}
   .hero-kicker{font-size:.72rem}
   h1{font-size:clamp(1.9rem,8.5vw,2.6rem);line-height:.96}
