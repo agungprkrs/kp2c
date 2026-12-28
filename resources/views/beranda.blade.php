@@ -16,7 +16,7 @@
   </div>
   <div class="hero-copy">
     <span class="hero-kicker">Sistem peringatan dini warga</span>
-    <h1><span>Pantau sungai,</span><em>Lindungi rumah.</em></h1>
+    <h1><span> Pantau sungai</span><em>Lindungi rumah</em></h1>
     <p>Kabar dari hulu, supaya warga di hilir sempat bersiap.</p>
     <a class="pil besar" href="{{ url('/pantau') }}">Lihat kondisi sungai <span aria-hidden="true">→</span></a>
   </div>
